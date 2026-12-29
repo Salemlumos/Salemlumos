@@ -14,7 +14,7 @@ Most of the time I'm building APIs, infrastructure stuff, automation tools, or i
 <p align="left">
   <code>
     igor@github:~$ human --version<br>
-    v25.10.11 (25y 10m 11d)
+    v25.10.12 (25y 10m 12d)
   </code>
 </p>
 <!--VERSION_END-->
